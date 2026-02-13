@@ -1,0 +1,45 @@
+# Semana da Computação DECSI - Monorepo
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Backend - NestJS
+backend/dist/
+backend/node_modules/
+
+# Frontend - Flutter
+frontend/.dart_tool/
+frontend/.packages
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/pubspec.lock
+frontend/.metadata
+frontend/android/
+frontend/ios/
+frontend/web/
+frontend/linux/
+frontend/macos/
+frontend/windows/
+frontend/test/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Coverage
+coverage/
