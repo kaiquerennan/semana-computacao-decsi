@@ -12,7 +12,7 @@ export class ScheduleService {
       (i) => i.userId === dto.userId && i.eventId === dto.eventId,
     );
     if (existing) {
-      throw new ConflictException('Evento já está na agenda');
+      throw new ConflictException('Evento ja está na agenda');
     }
 
     const item: ScheduleItem = {
